@@ -1,0 +1,16 @@
+[features]
+seeds = false
+init-if-needed = false
+
+[programs.localnet]
+metaplex_core_staking = "5XS9vgDNNQWnY5SGezzJQj8nZR3FE2LRSoeZC4GFVKeV"
+
+[registry]
+url = "https://api.github.com/repos/coral-xyz/anchor"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npm test"
